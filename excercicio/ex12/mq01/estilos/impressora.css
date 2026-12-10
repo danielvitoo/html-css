@@ -1,0 +1,17 @@
+@charset "UTF-8";
+
+/* Usando no modelo de impressora */
+
+html {
+    font-family:'Courier New', Courier, monospace, Arial;
+    font-size: 1em;
+    line-height: 1.5em;
+}
+
+menu {
+    display: none;
+}
+
+article {
+    width: 100%;
+}
